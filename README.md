@@ -9,6 +9,7 @@ All packs: https://spilrtheartist.itch.io
 
 | Pack | What is inside | Price | Link |
 |---|---|---|---|
+| Isekai World | 304 files: 14 characters, 34 weapons, 26 armor and outfits, 26 potions and magic items, 34 monsters, 72 overworld and town tiles, 64 UI pieces, 34 extras | $10, launch sale $8 to Jan 6, 2027 | https://spilrtheartist.itch.io/isekai-world |
 | Fantasy MMO RPG | 304 files: 12 characters, 24 swords, 24 armor and shields, 24 potions, 30 orbs and gems, 30 monsters, 70 dungeon tiles, 60 UI pieces, 30 extras | $10 | https://spilrtheartist.itch.io/fantasy-mmo-rpg |
 | Fantasy Sample | 54 files: wizard hero walk cycle, dungeon tiles, trees, icons and UI | $3 | https://spilrtheartist.itch.io/fantasy-sample |
 | Cute Critters | 151 files: 8 animals with walk cycles and props | $6 | https://spilrtheartist.itch.io/cute-critters |
